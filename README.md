@@ -1,7 +1,18 @@
-**About Me**
+# Hi, I'm Jacob Briggs
 
-Hello! My name is Jacob Briggs, and I am 18 and currently working through my last semester to graduate with a bachelor's degree in software engineering from BYU-Idaho. I have a strong passion for web development and software design, which you can explore in my portfolio at [jacobbriggs.us](https://jacobbriggs.us). My portfolio has my resume, projects, and contact information if you'd like to interact with me more. 
+Software engineer based in Idaho, USA, with a B.S. in Software Engineering from Brigham Young University–Idaho (2024). I enjoy building useful web applications, automation, research tools, and original games.
 
-In addition to my academic life, I am excited to announce that I will be serving a two-year LDS mission in Dallas, Texas, starting September 23, 2024. This mission is a wonderful opportunity for personal and spiritual growth.
+## What I work on
 
-I am always open to connecting with like-minded professionals and exploring new opportunities. Feel free to reach out to me for any collaborations or inquiries.
+- **Full-stack development:** JavaScript, TypeScript, React, Python, C#, REST APIs, and responsive interfaces.
+- **AI and automation:** Practical tools that make research and everyday workflows more efficient.
+- **Game development:** [Hillbilly Hoedown](https://secretdwarf.github.io/hillbilly-hoedown/) — my flagship original WebGL game in development — and [Sneeke](https://github.com/SecretDwarf/sneeke), an award-winning maze game from HackUSU 2023.
+- **Mentoring and collaboration:** I helped mentor approximately 90 students at BYU–Idaho and completed two years of Spanish-speaking missionary service in Dallas, Texas.
+
+I'm open to remote, part-time software development, technical collaboration, and freelance opportunities.
+
+## Let's connect
+
+- [Portfolio and résumé](https://jacobbriggs.us)
+- [LinkedIn](https://www.linkedin.com/in/jacob-briggs-541b27253)
+
